@@ -1,0 +1,24 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Skal jeg fortelle en til?",
+  "list": "Jeg kan {count} molbohistorier: {titles}.",
+  "not_found": "Den molbohistorien kan jeg ikke. Jeg kan {titles}.",
+  "and": "og",
+  "ask_for_one": "Si: fortell en molbohistorie."
+ },
+ "content_type": [
+  "molbohistorie",
+  "molbohistorien",
+  "molbohistorier",
+  "molbohistoriene"
+ ],
+ "collections": [
+  "molboene",
+  "molbohistoriene",
+  "mols",
+  "molbo"
+ ],
+ "collection": "Molbohistoriene",
+ "source": "V. Fausbølls utgave fra 1862, gjenfortalt"
+}

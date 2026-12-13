@@ -1,0 +1,25 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Te n'explico una altra?",
+  "list": "Sé {count} històries de molbos: {titles}.",
+  "not_found": "No conec aquesta història de molbos. Sé {titles}.",
+  "and": "i",
+  "ask_for_one": "Digues: explica'm una història de molbos."
+ },
+ "content_type": [
+  "història de molbos",
+  "històries de molbos",
+  "història dels molbos",
+  "històries dels molbos"
+ ],
+ "collections": [
+  "els molbos",
+  "molbos",
+  "molbo",
+  "mols",
+  "les històries de molbos"
+ ],
+ "collection": "Les històries de molbos",
+ "source": "l'edició de V. Fausbøll de 1862, explicada de nou"
+}

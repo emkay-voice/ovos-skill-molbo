@@ -1,0 +1,24 @@
+{
+  "skill_id": "ovos-skill-molbo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-molbo",
+  "package_name": "ovos-skill-molbo",
+  "pip_spec": "ovos-skill-molbo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Molboverhalen",
+  "description": "De oude Deense Molboverhalen over de slimme mensen van Mols – naverteld uit 1862 en verteld in alle talen van Emkay. Werkt offline.",
+  "examples": [
+    "vertel me een Molboverhaal",
+    "vertel het Molboverhaal over de ooievaar",
+    "wie zijn de Molboers?",
+    "welke Molboverhalen ken je?"
+  ],
+  "tags": [
+    "emkay",
+    "molbo",
+    "verhalen",
+    "denemarken",
+    "volksverhalen"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-molbo/main/icon.png"
+}

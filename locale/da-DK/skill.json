@@ -1,0 +1,24 @@
+{
+  "skill_id": "ovos-skill-molbo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-molbo",
+  "package_name": "ovos-skill-molbo",
+  "pip_spec": "ovos-skill-molbo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Molbohistorier",
+  "description": "De gamle danske molbohistorier om de kloge folk på Mols – genfortalt fra 1862 og fortalt på alle Emkays sprog. Virker uden net.",
+  "examples": [
+    "fortæl en molbohistorie",
+    "fortæl molbohistorien om storken",
+    "hvem er molboerne?",
+    "hvilke molbohistorier kender du?"
+  ],
+  "tags": [
+    "emkay",
+    "molbohistorier",
+    "historier",
+    "danmark",
+    "folkeeventyr"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-molbo/main/icon.png"
+}

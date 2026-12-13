@@ -1,0 +1,25 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Soll ich noch eine erzählen?",
+  "list": "Ich kenne {count} Molbo-Geschichten: {titles}.",
+  "not_found": "Diese Molbo-Geschichte kenne ich nicht. Ich kenne {titles}.",
+  "and": "und",
+  "ask_for_one": "Sag: Erzähl mir eine Molbo-Geschichte."
+ },
+ "content_type": [
+  "molbo geschichte",
+  "molbo geschichten",
+  "molbogeschichte",
+  "molbogeschichten"
+ ],
+ "collections": [
+  "die molboer",
+  "molboer",
+  "molbo",
+  "mols",
+  "die molbo geschichten"
+ ],
+ "collection": "Die Molbo-Geschichten",
+ "source": "V. Fausbølls Ausgabe von 1862, nacherzählt"
+}

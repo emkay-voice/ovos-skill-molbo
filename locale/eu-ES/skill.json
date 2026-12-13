@@ -1,0 +1,24 @@
+{
+  "skill_id": "ovos-skill-molbo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-molbo",
+  "package_name": "ovos-skill-molbo",
+  "pip_spec": "ovos-skill-molbo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Molbo istorioak",
+  "description": "Molboei buruzko istorio daniar zaharrak, Mols-eko jende jakintsuari buruzkoak – 1862tik berriro kontatuak, Emkay-ren hizkuntza guztietan. Konexiorik gabe dabil.",
+  "examples": [
+    "kontatu molbo istorio bat",
+    "kontatu molbo istorioa zikoina",
+    "nor dira molboak?",
+    "zein molbo istorio dakizkizu?"
+  ],
+  "tags": [
+    "emkay",
+    "molbo",
+    "istorioak",
+    "danimarka",
+    "herri ipuinak"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-molbo/main/icon.png"
+}

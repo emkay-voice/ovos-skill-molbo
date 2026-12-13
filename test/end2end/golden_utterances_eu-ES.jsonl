@@ -1,0 +1,11 @@
+{"utterance": "nor dira molboak", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "intent_label": "about.intent", "machine_generated": true}
+{"utterance": "zer da molbo bat", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "intent_label": "about.intent", "machine_generated": true}
+{"utterance": "zer dira molbo istorioak", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "intent_label": "about.intent", "machine_generated": true}
+{"utterance": "zein molbo istorio dakizkizu", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zenbat molbo istorio dakizkizu", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "kontatu molbo istorioa zikoina garian", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "machine_generated": true}
+{"utterance": "irakurri molbo istorioa zikoina garian", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "machine_generated": true}
+{"utterance": "kontatu molbo istorio bat", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "machine_generated": true}
+{"utterance": "irakurri molbo istorio bat", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "machine_generated": true}
+{"utterance": "badakizu molbo istoriorik", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "machine_generated": true}
+{"utterance": "hitz egin molboei buruz", "lang": "eu-ES", "skill_id": "ovos-skill-molbo.emkay-voice", "machine_generated": true}

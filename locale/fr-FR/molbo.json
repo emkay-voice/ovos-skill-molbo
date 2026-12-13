@@ -1,0 +1,25 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Je t'en raconte une autre ?",
+  "list": "Je connais {count} histoires de Molbo : {titles}.",
+  "not_found": "Je ne connais pas cette histoire de Molbo. Je connais {titles}.",
+  "and": "et",
+  "ask_for_one": "Dis : raconte-moi une histoire de Molbo."
+ },
+ "content_type": [
+  "histoire de molbo",
+  "histoires de molbo",
+  "histoire des molboer",
+  "histoires des molboer"
+ ],
+ "collections": [
+  "les molboer",
+  "molboer",
+  "molbo",
+  "mols",
+  "les histoires de molbo"
+ ],
+ "collection": "Les histoires de Molbo",
+ "source": "l'édition de V. Fausbøll de 1862, racontée à nouveau"
+}

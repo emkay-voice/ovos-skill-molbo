@@ -1,0 +1,24 @@
+{
+  "skill_id": "ovos-skill-molbo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-molbo",
+  "package_name": "ovos-skill-molbo",
+  "pip_spec": "ovos-skill-molbo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Storie dei Molbo",
+  "description": "Le antiche storie danesi dei Molbo, la saggia gente di Mols, raccontate di nuovo dall'edizione del 1862 in tutte le lingue di Emkay. Funziona offline.",
+  "examples": [
+    "raccontami una storia dei Molbo",
+    "raccontami la storia dei Molbo sulla cicogna",
+    "chi sono i Molbo?",
+    "quali storie dei Molbo conosci?"
+  ],
+  "tags": [
+    "emkay",
+    "molbo",
+    "storie",
+    "danimarca",
+    "racconti popolari"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-molbo/main/icon.png"
+}

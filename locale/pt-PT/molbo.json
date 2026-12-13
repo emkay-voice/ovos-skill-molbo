@@ -1,0 +1,25 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Queres que conte outra?",
+  "list": "Conheço {count} histórias dos Molbos: {titles}.",
+  "not_found": "Não conheço essa história dos Molbos. Conheço {titles}.",
+  "and": "e",
+  "ask_for_one": "Diz: conta-me uma história dos Molbos."
+ },
+ "content_type": [
+  "história dos molbos",
+  "histórias dos molbos",
+  "história de molbos",
+  "histórias de molbos"
+ ],
+ "collections": [
+  "os molbos",
+  "molbos",
+  "molbo",
+  "mols",
+  "as histórias dos molbos"
+ ],
+ "collection": "As histórias dos Molbos",
+ "source": "a edição de V. Fausbøll de 1862, recontada"
+}

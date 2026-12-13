@@ -1,0 +1,24 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Beste bat kontatuko dizut?",
+  "list": "{count} molbo istorio dakizkit: {titles}.",
+  "not_found": "Ez dut molbo istorio hori ezagutzen. Hauek dakizkit: {titles}.",
+  "and": "eta",
+  "ask_for_one": "Esan: kontatu molbo istorio bat."
+ },
+ "content_type": [
+  "molbo istorioa",
+  "molbo istorio",
+  "molbo istorioak",
+  "molboen istorioak"
+ ],
+ "collections": [
+  "molboak",
+  "molbo",
+  "mols",
+  "molbo istorioak"
+ ],
+ "collection": "Molbo istorioak",
+ "source": "V. Fausbøll-en 1862ko edizioa, berriro kontatua"
+}

@@ -1,0 +1,25 @@
+{
+ "say": {
+  "title": "{title}.",
+  "another": "Zal ik er nog een vertellen?",
+  "list": "Ik ken {count} Molboverhalen: {titles}.",
+  "not_found": "Dat Molboverhaal ken ik niet. Ik ken {titles}.",
+  "and": "en",
+  "ask_for_one": "Zeg: vertel me een Molboverhaal."
+ },
+ "content_type": [
+  "molboverhaal",
+  "molboverhalen",
+  "molbo verhaal",
+  "molbo verhalen"
+ ],
+ "collections": [
+  "de molboers",
+  "molboers",
+  "molbo",
+  "mols",
+  "de molboverhalen"
+ ],
+ "collection": "De Molboverhalen",
+ "source": "de uitgave van V. Fausbøll uit 1862, naverteld"
+}

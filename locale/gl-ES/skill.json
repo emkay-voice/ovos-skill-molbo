@@ -1,0 +1,24 @@
+{
+  "skill_id": "ovos-skill-molbo.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-molbo",
+  "package_name": "ovos-skill-molbo",
+  "pip_spec": "ovos-skill-molbo",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Historias de molbos",
+  "description": "As vellas historias danesas dos molbos, a xente sabia de Mols, contadas de novo a partir de 1862 en todos os idiomas de Emkay. Funciona sen conexión.",
+  "examples": [
+    "cóntame unha historia de molbos",
+    "cóntame a historia de molbos da cegoña",
+    "quen son os molbos?",
+    "que historias de molbos sabes?"
+  ],
+  "tags": [
+    "emkay",
+    "molbo",
+    "historias",
+    "dinamarca",
+    "contos populares"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-molbo/main/icon.png"
+}
