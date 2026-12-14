@@ -46,7 +46,7 @@ No settings, nothing to set up, nothing fetched from the net.
 
 ca-ES, da-DK, de-DE, en-US, es-ES, eu-ES, fr-FR, gl-ES, it-IT, nb-NO, nl-NL, pt-BR, pt-PT and sv-SE – the stories, the titles and everything it says and hears. They stay Danish stories in every language: Mols, Aarhus and Ebeltoft keep their names.
 
-The Danish stories are retold in modern Danish from the 1862 text. Every other language is a machine translation of them, and the reading pipeline says so before a story. Corrections are very welcome, via a pull request.
+The Danish stories are retold in modern Danish from the 1862 text. Every other language is a machine translation of them, and the reading pipeline says so before a story. Corrections are very welcome, via [OVOS Localize](https://openvoiceos.github.io/ovos-localize/) or a pull request.
 
 ## Where the stories come from
 
