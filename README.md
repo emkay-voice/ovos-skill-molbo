@@ -38,7 +38,7 @@ The first time, a story starts with who the Molboes are: they live on Mols in ea
 - a Molbo story asked for by kind, collection or title is answered with confidence 1.0; "tell me a story" with 0.9, like the other story providers, so a Molbo story is sometimes the story you get
 - it answers *ping* and *fetch* as the protocol says; the end of a story names the source
 
-**Without the pipeline** it has its own intents for the same sentences, tells the story itself and asks if you want another.
+**Without the pipeline** it has its own intents for the same sentences, tells the story itself and asks if you want another. When a story is over the face laughs for a moment (`ovos.face.expression`, drawn by [ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web); a GUI without faces ignores it). "Who are the Molboes?" is facts, so it gets none.
 
 No settings, nothing to set up, nothing fetched from the net.
 

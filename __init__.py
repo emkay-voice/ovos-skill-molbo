@@ -58,6 +58,8 @@ CONFIDENT, ANY_STORY = 1.0, 0.9
 ORIGINAL = "da"
 #: a story is not told again until this share of them has been told
 REPEAT_AFTER = 0.7
+#: the face's expressions (ovos-gui-web draws them; other GUIs ignore the message)
+FACE = "ovos.face.expression"
 
 
 def folder_for(lang):
@@ -162,9 +164,14 @@ class MolboSkill(OVOSSkill):
         self.told(story_id, stories)
         self.settings["heard_intro"] = True
         lead = (stories["intro"] + " ") if first else ""
-        self.speak(lead + say["title"].format(title=story["title"]) + " " + story["text"])
+        self.speak(lead + say["title"].format(title=story["title"]) + " " + story["text"], wait=True)
+        self._face("laughing")                      # the end of the story
         if self.ask_yesno(say["another"]) == "yes":
             self._tell(None)
+
+    def _face(self, name, seconds=3):
+        """The face for a moment - a laugh when a story is over."""
+        self.bus.emit(Message(FACE, {"name": name, "seconds": seconds}))
 
     @intent_handler("about.intent")
     def handle_about(self, message):
