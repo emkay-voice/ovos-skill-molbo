@@ -1,0 +1,30 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.common_reading.fetch_content.response:
+    when: the story, as paragraphs – the first time with who the Molboes are
+    data: '{paragraphs}'
+  ovos.common_reading.pong:
+    when: answers common reading's ping – this provider is here
+    data: '{collection, skill_id}'
+  ovos.common_reading.search.response:
+    when: answer a search for a Molbo story – or, as a story provider, for "tell me a story" – in the language it
+      was asked in
+    data: '{collection, confidence, content_id, machine_translated, skill_id, source, title}'
+  ovos.common_reading.vocabulary:
+    when: tell the reading pipeline what this provider reads, per language
+    data: '{collections, content_types, lang, remove, skill_id, titles}'
+  ovos.face.expression:
+    when: the face for a moment – a laugh when a story is over
+    data: '{name, seconds}'
+listens:
+  ovos.common_reading.fetch_content.{self.skill_id}:
+    does: the story, as paragraphs – the first time with who the Molboes are
+  ovos.common_reading.ping:
+    does: answers with ovos.common_reading.pong
+  ovos.common_reading.search:
+    does: answer a search for a Molbo story – or, as a story provider, for "tell me a story" – in the language it
+      was asked in
+  ovos.common_reading.vocabulary.get:
+    does: announces the words its collections can be asked for by
