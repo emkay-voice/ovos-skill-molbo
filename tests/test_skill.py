@@ -102,3 +102,19 @@ def test_fetch_and_ping(skill):
     assert sent(skill, "ovos.common_reading.fetch_content.response")[-1].data["paragraphs"] == []
     skill.handle_ping(Message("ovos.common_reading.ping", {"lang": "sv-SE"}))
     assert sent(skill, "ovos.common_reading.pong")[-1].data["collection"] == "Molbohistorierna"
+
+
+def test_a_language_with_only_some_texts_is_left_out(skill, tmp_path, monkeypatch):
+    """OVOS Localize sends a new language one file at a time: the skill still starts, without it."""
+    import shutil
+
+    import ovos_skill_molbo as molbo
+    shutil.copytree(molbo.LOCALE, tmp_path / "locale")
+    (tmp_path / "locale" / "xx").mkdir()
+    (tmp_path / "locale" / "xx" / "tell.intent").write_text("x\n", encoding="utf-8")
+    monkeypatch.setattr(molbo, "LOCALE", tmp_path / "locale")
+    skill.bus.sent.clear()
+    skill.announce()
+    told = {m.data["lang"] for m in sent(skill, molbo.VOCABULARY)}
+    assert "da-dk" in told and "xx" not in told
+    assert molbo.load("xx") == (None, None)

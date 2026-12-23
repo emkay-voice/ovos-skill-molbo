@@ -62,15 +62,21 @@ REPEAT_AFTER = 0.7
 FACE = "ovos.face.expression"
 
 
+def folders():
+    """The languages with the stories in them. OVOS Localize sends a new language one
+    file at a time, so a folder may have only some of its texts yet."""
+    return sorted(p for p in LOCALE.iterdir()
+                  if (p / "stories.json").is_file() and (p / "molbo.json").is_file())
+
+
 def folder_for(lang):
     """locale/<lang> for "da-dk", "da-DK" or "da" - or None."""
     lang = (lang or "").lower().replace("_", "-")
-    folders = sorted(p for p in LOCALE.iterdir() if p.is_dir())
-    for p in folders:
+    for p in folders():
         if p.name.lower() == lang:
             return p
     short = lang.split("-")[0]
-    return next((p for p in folders if p.name.lower().split("-")[0] == short), None)
+    return next((p for p in folders() if p.name.lower().split("-")[0] == short), None)
 
 
 def load(lang):
@@ -194,7 +200,7 @@ class MolboSkill(OVOSSkill):
 
     def announce(self, langs=None):
         """Tell the reading pipeline what this provider reads, per language."""
-        for folder in sorted(p for p in LOCALE.iterdir() if p.is_dir()):
+        for folder in folders():
             if langs and folder.name.lower() not in langs:
                 continue
             stories, texts = load(folder.name)

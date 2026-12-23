@@ -6,11 +6,6 @@ from conftest import LANGS, ROOT, load
 FIELD = re.compile(r"\{(\w+)\}")
 
 
-def test_languages_are_emkays():
-    assert LANGS == ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
-                     "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
-
-
 def test_every_language_has_every_story_and_text():
     da = load(ROOT / "locale/da-DK/stories.json")
     texts = load(ROOT / "locale/en-US/molbo.json")
