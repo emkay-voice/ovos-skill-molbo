@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-molbo"
-version = "0.1.1a1"
+version = "0.1.1"
 description = "The Danish Molbo stories about the wise people of Mols, retold from 1862 and told in every Emkay language - also a common reading provider. Offline. Made for Emkay, works on any OpenVoiceOS"
 readme = "README.md"
 license = {text = "Apache-2.0"}
